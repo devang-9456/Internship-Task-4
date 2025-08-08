@@ -1,0 +1,17 @@
+Summary of how Firewall filters traffic:
+
+Firewalls filter network traffic through a structured process that ensures only authorized communications occur while blocking potential threats:
+
+    Packet Inspection: The firewall examines each incoming and outgoing network packet for details such as source and destination IP addresses, ports, and protocol types.
+
+    Rule Evaluation: Each packet is compared against a set of predefined firewall rules in a prioritized order to determine whether it should be allowed or blocked.
+
+    Action Determination: Based on the rule evaluation, the firewall takes an action—allowing the packet to pass, blocking it entirely, or logging the event for security monitoring.
+
+    State Tracking (for Stateful Firewalls): Stateful firewalls maintain awareness of active connections, tracking the state of communication sessions to make context-aware decisions beyond single packets.
+
+    Logging and Monitoring: Security events and decisions are recorded by the firewall to facilitate analysis and detection of suspicious activities.
+
+    Default Action: If a packet does not match any explicit rule, the firewall applies a default policy, typically blocking unsolicited inbound traffic while allowing outbound communication.
+
+This systematic filtering acts as a barrier between trusted and untrusted networks, controlling traffic flow and protecting the system from unauthorized access and cyber threats.
